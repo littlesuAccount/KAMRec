@@ -3,7 +3,7 @@
 We conducted experiments on three publicly available real-world recommendation datasets from the Amazon platform:
 Baby, Sports, and Clothing. Each dataset contains item-side multimodal information (image and text), along with collaborative information and user ratings.
 
-Due to the large file size, please download it via the link below, and put it into /data
+Due to the large file size, please download it via the link below, and create a /data folder in the root directory, then place the downloaded dataset files into it.
 https://drive.google.com/drive/folders/1ahKhOfCVyKqQg0cOXmHKC9InRRrVYZuB?usp=drive_link
 
 ```
